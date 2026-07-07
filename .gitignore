@@ -1,0 +1,22 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Temporary preview files
+_preview/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large binary files that should not be committed
+*.zip
+*.rar
+*.tar.gz

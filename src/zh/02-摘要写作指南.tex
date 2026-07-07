@@ -1,0 +1,131 @@
+\documentclass[12pt]{article}
+\usepackage{_style}
+
+\title{摘要写作指南}
+\author{}
+\date{}
+
+\begin{document}
+\coverpage{摘要写作指南}
+
+摘要是论文里最特殊的一段：它最后写，却最先被读；它最短，却决定很多人是否打开全文。一个好的摘要应该独立自足——只读摘要的人也能准确说出你研究了什么、发现了什么、为什么重要。
+
+因为摘要必须浓缩全文，所以它不能在你还没想清楚结果时就写好。Cochrane 建议，先完成论文主体，提炼出核心贡献，再回头写摘要。提前写好的摘要往往承诺过多或偏离重点，反而让正文显得文不对题。
+
+摘要的写作本质上是在回答四个问题：你研究什么问题、你怎么回答、你发现了什么、这意味着什么。这四个问题不必机械地各占一句，但读者读完后应该能回答全部四个。任何不服务于这四个问题的句子，都可以删掉。
+
+\section{第一句话包含研究问题}
+
+摘要的第一句应该直接给出研究问题或核心判断。不要从"本文研究 X"开始——读者已经知道这是一篇论文。更好的开头是一个问题、一个判断，或者一个张力。
+
+比如"Do elite colleges help talented students join the social elite, or help incumbent elites retain their positions?" 这个开头没有任何铺垫，直接把论文的核心张力摆出来。另一种写法是用一个判断开场："Policy choices often entail trade-offs between workers and consumers." 这种写法适合那些问题域已经比较清晰的研究。
+
+要避免的开头是"近年来，X 引起了广泛关注"或"X 是一个重要的经济问题"。这些话不传递任何具体信息，删掉后摘要反而更干净。McCloskey 反复强调，每个词都要有用；摘要里尤其没有空间给空话。
+
+\begin{example}
+精英大学是帮助有才华的学生进入社会精英阶层，还是帮助既有精英保住其地位？我们将智利的代际关联数据与断点回归设计相结合，发现从代际视角看，精英大学两者兼具。
+\sourceline{Barrios-Fernández, Neilson \& Zimmerman, \textit{AER} 2026}
+\end{example}
+
+\begin{example}
+政策选择往往涉及工人与消费者之间的权衡。本文评估外国竞争如何改变企业并购的消费者福利效应与国内就业效应。
+\sourceline{Montag, \textit{AER} 2026}
+\end{example}
+
+两种风格都有效：一个用提问制造张力，一个用判断框定问题。共同点是第一句就让你知道这篇论文在讨论什么。
+
+\section{方法部分}
+
+摘要里的方法描述不是技术展示，而是让读者相信你的结果可信。你不需要列出所有回归变量，但需要点明识别来自哪里的变异。读者看到"随机分配""自然实验""断点回归""工具变量"这类词时，才能判断你的因果主张是否有支撑。
+
+同时，方法部分应该简短。一句话讲清数据、识别策略和关键外生来源就够了。重点是"为什么可信"，而不是"用了什么技术"。
+
+\begin{example}
+本文考察社会健康保险私有化的影响。我们利用 Medicaid 中的一项自然实验：近 10 万名参保者被随机分配至公立按项目付费体系与私人管理式医疗之间。
+\sourceline{Macambira, Geruso, Lollo, Ndumele \& Wallace, \textit{AER} 2026}
+\end{example}
+
+\begin{example}
+我们在一项自然实验中考察社会互动与友谊如何塑造学生的政治观点。学生被准随机地分入短期融入小组，这一安排缩小了政治观点分歧并促进了友谊形成。我们以同组成员身份作为友谊的工具变量。
+\sourceline{Algan, Dalvit, Do, Le Chapelain \& Zenou, \textit{AER} 2026}
+\end{example}
+
+两段都点出了识别的命门：前者是"近 10 万人随机分配"，后者是"准随机分组 + 工具变量"。读者一眼就能看出因果主张建立在什么之上。
+
+\section{主要发现}
+
+"我们发现 X 对 Y 有显著影响"是一句没有信息量的话。显著性只是统计判断，不是经济判断。摘要里的发现要带数字、带单位、带比较。读者读完摘要，应该能复述出至少一个具体数字。
+
+选择哪些数字放入摘要，取决于你最想让读者记住什么。通常是最核心的效应、最反直觉的结果、或者最有政策含义的估算。次要结果和稳健性检验应该留给正文。
+
+\begin{example}
+本文估计，气候变化造成的宏观经济损害比之前认为的大一个数量级。利用全球温度的自然变异，我们发现长期而言升温 1°C 将使世界 GDP 下降超过 20\%。
+\sourceline{Bilal \& Känzig, \textit{QJE} 2026}
+\end{example}
+
+\begin{example}
+应用程序使用具有传染性：室友大学期间应用使用每增加一个标准差，自身使用会增加 5.8\%。高应用使用对所有测度结果均有负面影响：应用使用每增加一个标准差，会使 GPA 降低同队列同专业标准差的 36.2\%，并使工资降低 2.3\%。
+\sourceline{Barwick, Chen, Fu \& Li, \textit{QJE} 2026}
+\end{example}
+
+第一个摘要把"大一个数量级"和"20\%"两个数前置，分量立刻显现。第二个更密，但结构清晰：传染性 $\rightarrow$ 自身危害 $\rightarrow$ 同伴影响。每个数字都服务一个卖点。
+
+\section{研究含义}
+
+摘要的最后一句应该回答"所以呢"。这个发现对政策、理论或某个争论意味着什么？不必展开，一句话就够。这一句是读者决定是否打开全文的最后推力。
+
+含义句要避免"我们讨论了政策含义"这种自我指涉。讨论留给正文，摘要只给结论。
+
+\begin{example}
+按照照常轨排放情景，升温意味着当前福利损失超过 30\%，碳的社会成本超过每吨 1,200 美元。这些影响表明，对美国等大国而言，单边脱碳政策是具有成本效益的。
+\sourceline{Bilal \& Känzig, \textit{QJE} 2026}
+\end{example}
+
+\begin{example}
+我们的结果表明，通过政策鼓励患者在其所在市场内重新配置到质量更高的 SNF，存在可观的潜在收益。
+\sourceline{Einav, Finkelstein \& Mahoney, \textit{Econometrica} 2025}
+\end{example}
+
+两段都直接推导出含义，没有绕弯。第一段从数字到政策结论，第二段指向政策方向。都很短，但有力。
+
+\section{摘要中应避免的内容}
+
+摘要里有一些东西通常不该出现。第一是文献引用。摘要是你推销自己发现的空间，不要把宝贵的字数让给别人的名字。第二是内部引用，比如"详见第三节""如表 2 所示"。摘要应该独立自足。第三是空话和自我指涉，比如"本文研究了""我们试图探讨"。
+
+Cochrane 还特别提醒，摘要里不要写"data are analyzed, theorems are proved"这类只描述动作、不给出结果的话。摘要要说你发现了什么，而不是你做了什么动作。
+
+\begin{example}
+本文使用一种新的工具变量策略来估计行为反应，即用到病毒起源地的距离作为 HIV 流行率的工具变量。我发现平均而言反应较低，这与既有文献一致；但对非 HIV 死亡率较低的人和更富裕的人而言，反应更大。
+\sourceline{Oster (2012)，引自 Nikolov}
+\end{example}
+
+这个摘要没有"本文考察了""我们分析了"这类套话，而是直接说方法和发现。每一句都增加信息。
+
+\section{摘要长度}
+
+多数经济学期刊要求摘要 100--150 词，有的放宽到 200 词左右。这个限制其实是帮助你的：它逼你删掉次要内容，只留下最重要的骨架。写摘要时，宁可砍掉一个有趣的次要发现，也不要让核心发现淹没在细节里。
+
+如果你的摘要超过 200 词，通常意味着你还没想清楚最重要的贡献是什么。回到论文主体，问自己：如果只能用三句话概括全文，我会怎么说？这三句话往往就是摘要的核心。
+
+\vspace{2em}
+\noindent\textbf{小结}
+
+\noindent 摘要的写作可以概括为：第一句钉问题，方法讲变异，发现带数字，含义一句话。写完后数一下字数，删掉所有不增加信息的词。最后定稿前再检查一遍：只读摘要的人，能不能向同事讲清楚这篇论文？
+
+\referencessection{%
+  \item Cochrane, J. H. \textit{Writing Tips for Ph.D. Students}.
+  \item McCloskey, D. N. \textit{Economical Writing}.
+  \item Thomson, W. \textit{A Guide for the Young Economist}.
+  \item Nikolov, P. \textit{Writing Tips for Crafting Effective Economics Research Papers}（中译本）.
+}{%
+  \item Barrios-Fern\'{a}ndez, Neilson \& Zimmerman, \textit{AER} 2026.
+  \item Montag, \textit{AER} 2026.
+  \item Macambira, Geruso, Lollo, Ndumele \& Wallace, \textit{AER} 2026.
+  \item Algan, Dalvit, Do, Le Chapelain \& Zenou, \textit{AER} 2026.
+  \item Bilal \& K\"{a}nzig, \textit{QJE} 2026.
+  \item Barwick, Chen, Fu \& Li, \textit{QJE} 2026.
+  \item Einav, Finkelstein \& Mahoney, \textit{Econometrica} 2025.
+  \item Oster (2012).
+}
+
+\end{document}

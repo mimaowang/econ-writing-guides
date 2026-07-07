@@ -1,0 +1,127 @@
+% ============================================================
+%  经济学论文写作指南 —— 共享排版样式
+%  引擎: XeLaTeX
+%  设计目标：学术风格、字号舒适、版面简洁
+% ============================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{_style}[2026/07/07 写作指南共享样式 v3]
+
+% ---------- 基础包 ----------
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage[a4paper,top=2.6cm,bottom=2.6cm,left=2.8cm,right=2.8cm]{geometry}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage[most]{tcolorbox}
+
+% ---------- 字号设置（正文 14pt） ----------
+\makeatletter
+\renewcommand{\normalsize}{\@setfontsize\normalsize{14pt}{20pt}}
+\renewcommand{\small}{\@setfontsize\small{12pt}{16pt}}
+\renewcommand{\footnotesize}{\@setfontsize\footnotesize{10.5pt}{14pt}}
+\renewcommand{\large}{\@setfontsize\large{16pt}{22pt}}
+\renewcommand{\Large}{\@setfontsize\Large{18pt}{24pt}}
+\renewcommand{\LARGE}{\@setfontsize\LARGE{20pt}{26pt}}
+\renewcommand{\huge}{\@setfontsize\huge{24pt}{30pt}}
+\renewcommand{\Huge}{\@setfontsize\Huge{28pt}{34pt}}
+\makeatother
+
+% ---------- 字体 ----------
+% 中文字体：宋体为主，黑体为粗，楷体为斜（学术汇报常用组合）
+\setCJKmainfont[BoldFont={SimHei},ItalicFont={KaiTi}]{SimSun}
+\setCJKsansfont{SimHei}
+\setCJKmonofont{KaiTi}
+
+% 西文字体：Times New Roman + Arial（学术汇报常用组合）
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+
+% 中英混排优化
+\xeCJKsetup{PunctStyle=quanjiao, CheckSingle, CJKmath=true}
+
+% ---------- 版面与行距 ----------
+\setstretch{1.45}
+\setlength{\parskip}{0.55em plus 0.15em minus 0.1em}
+\setlength{\parindent}{2em}
+
+% ---------- 颜色（学术蓝） ----------
+\definecolor{ink}{RGB}{0,51,102}        % 藏青：主标题、章节标题
+\definecolor{accent}{RGB}{0,82,147}     % 中蓝：强调、链接、范例框
+\definecolor{shade}{RGB}{240,245,250}   % 浅蓝：范例框背景
+\definecolor{muted}{RGB}{80,80,90}      % 灰：次要文字
+
+% ---------- 章节标题 ----------
+\titleformat{\section}
+  {\LARGE\bfseries\color{ink}}
+  {\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{2em}{1em}
+
+\titleformat{\subsection}
+  {\large\bfseries\color{ink}}
+  {\thesubsection}{0.55em}{}
+\titlespacing*{\subsection}{0pt}{1.4em}{0.6em}
+
+% ---------- 列表 ----------
+\setlist[itemize]{leftmargin=2.2em,itemsep=0.3em,topsep=0.4em,parsep=0pt}
+\setlist[enumerate]{leftmargin=2.4em,itemsep=0.3em,topsep=0.4em,parsep=0pt}
+
+% 参考文献列表：无项目符号、悬挂缩进
+\newenvironment{reflist}{%
+  \begin{itemize}[leftmargin=2em,label={},itemsep=0.25em,topsep=0.4em,parsep=0pt]%
+}{\end{itemize}}
+
+% ---------- 范例引文框 ----------
+\newCJKfontfamily\kaishu{KaiTi}
+\newtcolorbox{example}[1][]{%
+  enhanced, breakable,
+  colback=shade, colframe=accent, boxrule=0pt,
+  leftrule=3pt, arc=0pt, outer arc=0pt,
+  left=12pt, right=12pt, top=8pt, bottom=8pt,
+  before skip=0.9em, after skip=1em,
+  fontupper=\kaishu\linespread{1.3}\selectfont,
+  #1}
+
+\newcommand{\sourceline}[1]{%
+  \par\nobreak\vspace{0.25em}%
+  \hfill{\small\color{muted}\textit{—— #1}}\par}
+
+% ---------- 页眉页脚 ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\thepage}
+
+% 防止作者名被断字
+\hyphenation{sheeesocute}
+
+% ---------- 超链接 ----------
+\hypersetup{colorlinks=true, linkcolor=ink, urlcolor=accent,
+  pdftitle={经济学论文写作指南}, pdfauthor={sheeesocute}}
+
+% ---------- 封面 ----------
+\newcommand{\coverpage}[1]{%
+  \thispagestyle{empty}
+  \vspace*{3cm}
+  \begin{center}
+    {\fontsize{32}{38}\selectfont\bfseries\color{ink} #1}\\[1.2em]
+    {\normalsize\color{muted} sheeesocute}\\[0.3em]
+    {\small\color{accent} \url{https://github.com/mimaowang}}
+  \end{center}
+  \clearpage
+}
+
+% ---------- 参考文献与声明 ----------
+\newcommand{\referencessection}[2]{%
+  \section*{参考文献与声明}
+  \subsection*{写作指南}
+  \begin{reflist}#1\end{reflist}
+  \subsection*{示例文献}
+  \begin{reflist}#2\end{reflist}
+  \vspace{1em}
+  \noindent\textbf{声明：}本指南仅供学习使用，由 sheeesocute 个人整理，转载需标明作者和出处。\\[0.3em]
+  \noindent\textbf{Disclaimer:} This guide is for educational purposes only, compiled by sheeesocute. Please cite the author and source when redistributing.
+}
